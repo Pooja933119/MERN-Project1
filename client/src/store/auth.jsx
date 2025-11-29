@@ -9,7 +9,7 @@ export const AuthContext = createContext();
 export const AuthProvider =  ({children}) =>{
     const [token,setToken] = useState(localStorage.getItem('token'));
     const [user,setUser] = useState("");
-    const [service,setService] = useState("");
+    const [service,setService] = useState([]);
     const [contacts,setContacts] = useState("");
     const [users,setUsers] = useState([]);
     const [isLoading,setIsLoading] = useState(true);
