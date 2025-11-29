@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    overflow: hidden;
+    background-color: #333;
+   color: #fff;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    font-size: 20px;
+    padding: 10px 0;
+}
+
+#logo {
+    float: left;
+    font-size: 1.5em;
+    padding: 10px 15px;
+}
+
+nav {
+    float: right;
+}
+
+.nav-links {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.nav-links li a:hover {
+    background-color: #555;
+}
+
+.registration-form{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+input[type="text"][type="email"][type="password"][type="phone"]{
+    padding: 10px;
+}
+.register-input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px;
+}
+.subContainer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.card{
+    min-width: 300px;
+    height: auto;
+    background-color: bisque;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    background-color: aquamarine;
+    color:black;
+}
